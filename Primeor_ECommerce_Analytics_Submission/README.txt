@@ -1,4 +1,5 @@
 PRIMEOR SOLUTIONS – E-COMMERCE DATA ANALYTICS INTERNSHIP
+
 Package contents:
 - Cleaned_Dataset.csv: cleaned data (51,271 rows).
 - Excel_Analysis.xlsx: cleaned data, KPIs, rankings, regional/category/segment/monthly summaries.
