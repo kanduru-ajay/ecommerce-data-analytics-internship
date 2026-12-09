@@ -1,0 +1,9 @@
+Raw rows: 51325
+Exact duplicate rows removed: 54
+Rows after duplicate removal: 51271
+Missing customer_name values replaced with 'Unknown': 79
+Missing profit values retained as NULL/blank (not imputed): 14
+Sales values converted to numeric: yes
+Date fields parsed day-first and exported ISO YYYY-MM-DD: yes
+Text fields trimmed: yes
+Invalid numeric checks: sales<0=0, quantity<=0=0, discount outside [0,1]=0, shipping_cost<0=0

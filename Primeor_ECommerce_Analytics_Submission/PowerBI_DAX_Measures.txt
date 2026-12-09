@@ -1,0 +1,7 @@
+-- Create these measures in Power BI after importing Cleaned_Dataset.csv
+Total Sales = SUM(ecommerce[sales])
+Total Profit = SUM(ecommerce[profit])
+Total Orders = DISTINCTCOUNT(ecommerce[order_id])
+Average Discount = AVERAGE(ecommerce[discount])
+Profit Margin = DIVIDE([Total Profit], [Total Sales], 0)
+Negative Profit Rows = CALCULATE(COUNTROWS(ecommerce), ecommerce[profit] < 0)

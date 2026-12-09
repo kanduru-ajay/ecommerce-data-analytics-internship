@@ -1,0 +1,20 @@
+POWER BI DASHBOARD BUILD GUIDE
+1. Open Power BI Desktop > Get Data > Text/CSV > Cleaned_Dataset.csv > Load.
+2. Confirm order_date and ship_date are Date; sales/profit/shipping_cost are Decimal Number; quantity/year are Whole Number; discount is Decimal Number.
+3. Create measures from PowerBI_DAX_Measures.txt.
+
+PAGE 1 – EXECUTIVE OVERVIEW
+KPI Cards: Total Sales, Total Profit, Total Orders, Average Discount.
+Visuals: Sales by Region (clustered bar); Profit by Category (column); Sales by Market (bar).
+Slicers: order_year, market, region, category.
+
+PAGE 2 – SALES ANALYSIS
+Visuals: Sales by Region; Sales by Market; Monthly Sales Trend (line using order_month sorted ascending); Category Performance (stacked column).
+Slicers: order_year, market, segment.
+
+PAGE 3 – PRODUCT & CUSTOMER INSIGHTS
+Visuals: Top 10 Products by Sales; Top 10 Customers by Sales; Profit by Sub-Category; Sales by Segment.
+Slicers: category, sub_category, segment, ship_mode.
+
+Formatting: use a consistent navy/blue/teal theme, display sales/profit with thousands separators, show discount as percentage, add clear titles and data labels, and enable cross-filtering between visuals.
+IMPORTANT: This guide and DAX measures are Power BI-ready supporting files, not a .pbix file. Open Power BI Desktop, build the pages, then Save As ECommerce_Analytics_Dashboard.pbix and add that file to the ZIP before final submission.
